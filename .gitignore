@@ -1,0 +1,28 @@
+# Secrets: only .env.example is ever committed
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+credentials.json
+token.json
+*_token*
+*_secret*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local state that should never be published
+logs/
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# macOS
+.DS_Store
