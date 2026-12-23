@@ -1,5 +1,7 @@
 # A local-first knowledge base for LLM retrieval and reasoning
 
+[![License](https://img.shields.io/github/license/barrynauta/kb-stack-docs)](LICENSE)
+
 Notes as plain markdown on disk, indexed locally, searchable by an agent, and reasoned over with local graphs. No metered API for retrieval, no vendor store, no data leaving the machine unless you deliberately send it.
 
 This repository documents the architecture and ships the pieces that are generic enough to be reused. It is a reference for building your own, not a product. Nothing here is supported.
